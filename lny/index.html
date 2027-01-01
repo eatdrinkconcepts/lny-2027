@@ -15,6 +15,27 @@
 body{margin:0;background:#FFF6DC}
 a{color:#A3161F}a:hover{color:#6E0E14}
 </style>
+<script>
+  (function(w, d, t, h, s, n) {
+    w.FlodeskObject = n;
+    var fn = function() {
+      (w[n].q = w[n].q || []).push(arguments);
+    };
+    w[n] = w[n] || fn;
+    var f = d.getElementsByTagName(t)[0];
+    var v = '?v=' + Math.floor(new Date().getTime() / (120 * 1000)) * 60;
+    var sm = d.createElement(t);
+    sm.async = true;
+    sm.type = 'module';
+    sm.src = h + s + '.mjs' + v;
+    f.parentNode.insertBefore(sm, f);
+    var sn = d.createElement(t);
+    sn.async = true;
+    sn.noModule = true;
+    sn.src = h + s + '.js' + v;
+    f.parentNode.insertBefore(sn, f);
+  })(window, document, 'script', 'https://assets.flodesk.com', '/universal', 'fd');
+</script>
 <style>html{scroll-behavior:smooth} img{max-width:100%}</style>
 </head>
 <body>
@@ -71,10 +92,18 @@ a{color:#A3161F}a:hover{color:#6E0E14}
 <h3 style="margin: 0 0 16px; font-size: 14px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase">January</h3>
 <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 20px; margin-bottom: 48px">
 <article style="background: #FFFFFF; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px; border: 1px solid #EADDB8">
-<p style="margin: 0; font-size: 14px; font-weight: 600; color: #C8102E">Thu, Jan 14</p>
+<p style="margin: 0; font-size: 14px; font-weight: 600; color: #C8102E">Thu, Jan 14 · 6:30–8:00 PM</p>
 <h4 style="margin: 0; font-family: 'Noto Sans Canadian Aboriginal', 'Noto Sans', system-ui, sans-serif; font-weight: 600; font-size: 26px; line-height: 1.15">How to Go! Learn China’s Oldest Game</h4>
-<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3A322C; flex-grow: 1">Learn to play Go, the ancient strategy game of black and white stones.</p>
-<span style="align-self: flex-start; font-size: 14px; font-weight: 600; color: #5A4E44; margin-top: 4px">Details coming soon</span>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3A322C; flex-grow: 1">Learn the history of Go, also known as WeiQi, and how to play this centuries-old game of strategy. All experience levels welcome. Taught by Jonathan Evans. At the 1882 Foundation, 508 I St NW.</p>
+<p style="margin: 0; font-size: 14px; color: #5A4E44">Hosted by 1882 Foundation</p>
+<a href="https://1882foundation.org/event/how-to-go/" target="_blank" rel="noopener" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 999px; border: 1.5px solid #1A1A1A; color: #1A1A1A; font-weight: 600; font-size: 14px; text-decoration: none; margin-top: 4px">Event details</a>
+</article>
+<article style="background: #FFFFFF; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px; border: 1px solid #EADDB8">
+<p style="margin: 0; font-size: 14px; font-weight: 600; color: #C8102E">Thu, Jan 21 · 6:30–8:30 PM · $25</p>
+<h4 style="margin: 0; font-family: 'Noto Sans Canadian Aboriginal', 'Noto Sans', system-ui, sans-serif; font-weight: 600; font-size: 26px; line-height: 1.15">Tile Making Workshop with Kin and Tsugi</h4>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3A322C; flex-grow: 1">Hand-paint your own ceramic mahjong tile bag charm after a live demo on the history and symbolism of mahjong tile art. Materials and light refreshments included. At the 1882 Foundation, 508 I St NW.</p>
+<p style="margin: 0; font-size: 14px; color: #5A4E44">Hosted by 1882 Foundation &amp; Kin and Tsugi</p>
+<a href="https://1882foundation.org/event/tile-making-workshop-with-kin-and-tsugi/" target="_blank" rel="noopener" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 999px; border: 1.5px solid #1A1A1A; color: #1A1A1A; font-weight: 600; font-size: 14px; text-decoration: none; margin-top: 4px">Details &amp; RSVP</a>
 </article>
 <article style="background: #FFFFFF; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px; border: 1px solid #EADDB8">
 <p style="margin: 0; font-size: 14px; font-weight: 600; color: #C8102E">Sun, Jan 24</p>
@@ -176,8 +205,9 @@ a{color:#A3161F}a:hover{color:#6E0E14}
 </div>
 <div style="background: #6ABF69; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
 <h3 style="margin: 0; font-family: 'Noto Sans Canadian Aboriginal', 'Noto Sans', system-ui, sans-serif; font-weight: 600; font-size: 26px">Stay in the loop</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.55">Get event updates and RSVP reminders.</p>
-<a href="mailto:welcome@lionspathdc.org?subject=Lunar%20New%20Year%20updates" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 999px; background: #1A1A1A; color: #FFF6DC; font-weight: 600; font-size: 14px; text-decoration: none">Email us to stay updated</a>
+<p style="margin: 0; font-size: 15px; line-height: 1.55">Sign up for Lunar New Year event updates, RSVP reminders and news from DC’s Chinatown.</p>
+<div id="fd-form-6b37c4e7988a944851c17bf5" style="margin-top: 4px"></div>
+<script>window.fd('form', { formId: '6b37c4e7988a944851c17bf5', containerEl: '#fd-form-6b37c4e7988a944851c17bf5' });</script>
 </div>
 </div>
 </section>
